@@ -19,7 +19,8 @@ Welcome to the react_django_demo_app wiki!
 
 
 ## Application running :+1: 
-![image](https://user-images.githubusercontent.com/58244012/216757327-83a253aa-c738-4e90-baaf-6dd399e64d33.png)
+![image](https://user-images.githubusercontent.com/58244012/216758024-cb56fc82-5c6a-4a37-ab0f-99dcb40740ba.png)
+
 
 
 
